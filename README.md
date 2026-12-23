@@ -1,6 +1,6 @@
 # Velora - Fashion M-Commerce App (React Native)
 
-**Module:** Handheld Device Programming I (React Native) - Java Institute for Advanced Technology
+**Module:** Handheld Device Programming I (React Native)
 **Domain:** Fashion & Clothing Store
 **Stack:** React Native (Expo) - Node.js + Express REST API - SQLite database - AsyncStorage
 
@@ -23,8 +23,8 @@ view details, manage a cart, place orders and track them. An admin account can m
 | Admin | Add / edit / delete products, view all orders, change order status |
 | Local storage | Session, per-user cart, per-user favourites, recent searches (AsyncStorage) |
 
-> Payment gateway integration is optional in the assessment. Checkout and order placement are fully
-> implemented without it; no card data is collected or stored anywhere.
+> Checkout and order placement are fully
+> implemented without Payment gateway integration; no card data is collected or stored anywhere.
 
 ## 2. Architecture
 
@@ -130,16 +130,3 @@ The API address is detected automatically - no configuration needed.
 - **Phone cannot connect but web works** - phone and PC are on different Wi-Fi. Or create `mobile/.env` with `EXPO_PUBLIC_API_URL=http://<PC-IP>:4000` and restart Expo with `npx expo start -c`.
 - **Images missing** - the seed ran offline and used fallback images. Stop the backend and run `npm run seed` (with internet), then `npm start`.
 - **Port 4000 in use** - run `PORT=5000 npm start` (Windows: `set PORT=5000 && npm start`) and set `EXPO_PUBLIC_API_URL` accordingly.
-
-## 7. Marking criteria mapping
-
-| Criteria | Where |
-|----------|-------|
-| Application naming & concept (5%) | "Velora" fashion store, consistent branding |
-| UI design & styling (20%) | `theme.js`, `components/`, all screens |
-| Backend & CRUD (20%) | `backend/routes/*`, `api/client.js`, Admin screens |
-| Database structure (15%) | `backend/db.js` (5 related tables, constraints, transactions) |
-| AsyncStorage (10%) | `utils/storage.js`, Auth/Cart/Wishlist contexts, recent searches |
-| Product list & cart (15%) | `HomeScreen`, `ProductCard`, `CartContext`, `CartScreen` |
-| Video (10%) | see `VIDEO_SCRIPT.md` |
-| Code quality & docs (5%) | this README, comments, separated folders |
